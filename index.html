@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YT Comment</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 720px; margin: 0 auto; padding: 40px 20px;
+         font: 16px/1.6 -apple-system, Segoe UI, Roboto, sans-serif; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .sub { opacity: .7; margin-top: 0; }
+  h2 { font-size: 19px; margin-top: 32px; }
+  ul { padding-left: 20px; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #8884; opacity: .8; }
+</style>
+</head>
+<body>
+<h1>YT Comment</h1>
+<p class="sub">Инструмент для ведения комментариев собственного YouTube-канала.</p>
+
+<h2>Что делает приложение</h2>
+<p>
+YT Comment — приватный инструмент одного автора. Он помогает владельцу канала
+вести комментарии от имени этого канала: отслеживает публикации на выбранном
+владельцем списке каналов, готовит текст комментария и публикует его через
+официальный YouTube Data API v3 после проверок качества.
+</p>
+
+<h2>Какие разрешения запрашиваются и зачем</h2>
+<ul>
+  <li><code>https://www.googleapis.com/auth/youtube.force-ssl</code> — публикация
+      комментариев от имени канала владельца и чтение статистики уже
+      опубликованных комментариев (количество лайков, наличие в ленте).</li>
+</ul>
+<p>
+Другие разрешения не запрашиваются. Приложение не загружает видео, не меняет
+настройки канала, не управляет подписками и не публикует ничего, кроме
+комментариев.
+</p>
+
+<h2>Кто пользуется</h2>
+<p>
+Приложение не публичное и не распространяется. Авторизацию проходит один
+человек — владелец канала. Регистрация пользователей отсутствует.
+</p>
+
+<footer>
+  <p><a href="privacy.html">Политика конфиденциальности</a></p>
+</footer>
+</body>
+</html>
